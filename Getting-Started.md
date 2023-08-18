@@ -14,7 +14,7 @@ Welcome to LoganNodes! Follow the steps below to get started with setting up you
 
 Congratulations! You have successfully set up your Minecraft server with LoganNodes. Feel free to explore additional customization options and invite friends to join your server.
 
-If you have any questions or need further assistance, don't hesitate to reach out to us on our Discord server or contact us via email at [info@logan-nodes.com](mailto:info@logan-nodes.com).
+If you have any questions or need further assistance, don't hesitate to reach out to us on our Discord server or contact Ash via email at [ash@logan-nodes.com](mailto:ash@logan-nodes.com).
 
 ---
 
