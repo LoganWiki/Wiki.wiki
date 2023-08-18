@@ -4,11 +4,11 @@ This wiki serves as a comprehensive knowledge base for various topics, tutorials
 
 ## Table of Contents
 
-- [Getting Started](getting-started.md)
-- [Tutorials](tutorials.md) 
-- [FAQs](faqs.md)
-- [Troubleshooting](troubleshooting.md)
-- [Resources](resources.md)
+- [Getting Started](Getting-Started)
+- [Tutorials](Tutorials) 
+- [FAQs](FAQs)
+- [Troubleshooting](Troubleshooting)
+- [Resources](Resources)
 
 ## Contributing
 
